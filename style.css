@@ -1,0 +1,198 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ), url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+    background-size: cover;
+    background-position: center;
+}
+
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    color: #ff7200;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.menu ul{
+    display: flex;
+    list-style: none;
+}
+
+.menu ul li{
+    margin: 0 20px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover{
+    color: #ff7200;
+}
+
+.search{
+    display: flex;
+}
+
+.srch{
+    width: 200px;
+    height: 35px;
+    background: transparent;
+    border: 1px solid #ff7200;
+    color: #fff;
+    padding: 5px 10px;
+    border-right: none;
+    outline: none;
+}
+
+.btn{
+    width: 100px;
+    height: 35px;
+    background: #ff7200;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #fff;
+    color: #ff7200;
+}
+
+.content{
+    width: 1200px;
+    margin: auto;
+    color: #fff;
+    position: relative;
+    top: 80px;
+}
+
+.content h1{
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.content h1 span{
+    color: #ff7200;
+    font-size: 60px;
+}
+
+.para{
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.cn{
+    width: 160px;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.cn a{
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+.cn:hover{
+    background: #fff;
+}
+
+.form{
+    width: 300px;
+    height: 420px;
+    background: rgba(0,0,0,0.8);
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.form h2{
+    width: 100%;
+    text-align: center;
+    color: #ff7200;
+    margin-bottom: 20px;
+}
+
+.form input{
+    width: 100%;
+    height: 35px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #ff7200;
+    color: #fff;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.form .btn{
+    width: 100%;
+    border-radius: 10px;
+    background: #fff;      
+    color: #ff7200;       
+}
+.form .btn:hover{
+    background: #ff7200;   
+    color: #fff;           
+}
+
+
+.link{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.form a{
+    text-decoration: none;
+    color: #ff7200;
+    display: block;
+    text-align: center;
+}
+
+.liw{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.icon{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+}
+
+.icon a{
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.icon a:hover{
+    color: #ff7200;
+}
